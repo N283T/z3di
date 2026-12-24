@@ -1,5 +1,7 @@
 # z3di
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25599965.svg)](https://doi.org/10.5281/zenodo.25599965)
+
 Pure-Zig 0.17.1 **Foldseek 3Di Structural Alphabet, Search, Clustering & FoldMason-Style MSTA Engine**, built on [`zbiokit-commons`](https://github.com/N283T/zbiokit-commons) (`v0.11.2`) for fast zero-copy `.pdb`, `.cif`/`.mmcif`, `.bcif`, and compressed (`.gz`/`.zst`/`.lz4`) structure I/O.
 
 ## Features
