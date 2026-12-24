@@ -1,0 +1,20 @@
+# Build artifacts
+zig-out/
+zig-pkg/
+.zig-cache/
+.zig-global-cache/
+
+# Generated databases and cached external test data
+*.z3di
+*.3di.fasta
+*.fasta
+*.pdb
+*.cif
+*.cif.gz
+*.bcif
+*.ent
+*.kerasify
+*.out
+__pycache__/
+*.pyc
+.DS_Store

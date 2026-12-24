@@ -1,0 +1,22 @@
+{
+  "title": "z3di",
+  "description": "<p>Pure-Zig Foldseek 3Di structural alphabet encoder, SIMD Smith-Waterman search, parallel clustering, and FoldMason-style progressive MSTA engine. Clean-room MIT code with runtime Foldseek weight loading (no GPL weights bundled).</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Nagae, Tsubasa",
+      "affiliation": "Artificial Intelligence Research Center (AIRC), National Institute of Advanced Industrial Science and Technology (AIST); Graduate School of Medical Life Science, Yokohama City University",
+      "orcid": "0009-0003-2202-8741"
+    }
+  ],
+  "keywords": [
+    "structural-biology",
+    "bioinformatics",
+    "protein-structure",
+    "3di",
+    "foldseek",
+    "zig"
+  ]
+}
